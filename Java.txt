@@ -1,0 +1,1050 @@
+    1.  What is OOP?
+OOP stands for Object-Oriented Programming.
+
+Procedural programming is about writing procedures or methods that perform operations on the data while object-oriented programming is about creating objects that contain both data and methods
+
+OOP is faster and easier to execute
+
+OOP provides a clear structure for the programs
+
+     2. What are about classes and object?
+Classes and objects are the two main aspects of object-oriented programming
+
+Everything in Java is associated with classes and objects, along with its attributes and methods.
+
+3.What is Class attribute?
+
+
+In Java, variables declared inside a class are called "attributes".
+
+You can also say that attributes are variables that belong to a class.
+
+4.What is Final Keyword?
+
+
+The final keyword is useful when you want a variable to always store the same value, like PI (3.14159...).
+
+The final keyword is called a "modifier".
+
+
+5.What is Contructor?
+
+
+A constructor in Java is a special method that is used to initialize objects.
+
+The constructor is called when an object of a class is created.
+
+Constructors can also take parameters, which is used to initialize attributes.
+
+6.What is this Keyword?
+
+
+The this keyword in Java refers to the current object in a method or constructor.
+
+The this keyword is often used to avoid confusion when class attributes have the same name as method or constructor parameters.
+
+7.What is Modifiers?
+
+
+The public keyword is an access modifier,  it is used to set the access level for classes, attributes, methods and constructors.
+
+Access Modifiers - controls the access level
+
+Non-Access Modifiers - do not control access level, but provides other functionality.
+
+public
+ The code is accessible for all classes
+ 
+ 
+private
+ The code is only accessible within the declared class
+ 
+ 
+default
+ The code is only accessible in the same package. This is used when you don't specify a modifier. You will learn more about packages in the Packages chapter
+ 
+ 
+protected
+ The code is accessible in the same package and subclasses. 
+ 
+     8. Non access modifiers?
+Non-access modifiers do not control visibility (like public or private), but instead add other features to classes, methods, and attributes.
+
+The most commonly used non-access modifiers are final, static, and abstract.
+
+Modifier
+Description
+
+final
+ Attributes and methods cannot be overridden/modified
+ 
+static
+ Attributes and methods belong to the class, not to objects. This means all objects share the same static attribute, and static methods can be called without creating objects.
+ 
+abstract
+ Can only be used in an abstract class, and can only be used on methods. The method does not have a body, for example abstract void run();. The body is provided by the subclass (inherited from).
+ 
+
+9.What is Encapsulation?
+
+Wrapping data (variables) and methods into a single unit (class) and restricting direct access to data.
+
+
+How in Java: Use private fields with public getters and setters. 
+10. What is Abstraction?
+
+
+Hiding implementation details and exposing only essential features.
+
+
+How in Java: Achieved using abstract classes and interfaces. 
+11. What is Package?
+
+
+Package is used to group related classes. Think of it as a folder in a file directory. We use packages to avoid name conflicts, and to write a better maintainable code. Packages are divided into two categories:
+
+Built-in Packages (packages from the Java API)--import java.util.*;
+
+User-defined Packages (create your own packages). -- package mypack
+
+12. What is Inhertitance?
+it is possible to inherit attributes and methods from one class to another. We group the "inheritance concept" into two categories:
+
+subclass (child) - the class that inherits from another class
+
+superclass (parent) - the class being inherited from
+
+To inherit from a class, use the extends keyword.
+
+The Five Types of Inheritance in OOP (with respect to Java)
+
+Single Inheritance
+
+One child class inherits from one parent class.
+
+
+Example in real life: A “Car” class inherited by a “Sedan” class.
+
+
+
+Multilevel Inheritance
+
+A chain of inheritance: a class inherits from another class, which itself inherits from another.
+
+
+Example: “Grandparent → Parent → Child.”
+
+
+
+Hierarchical Inheritance
+
+Multiple child classes inherit from the same parent class.
+
+
+Example: “Animal” as parent, with “Dog” and “Cat” as children.
+
+
+
+Multiple Inheritance
+
+A class inherits from more than one parent class.
+
+
+Not supported directly in Java (to avoid ambiguity known as the diamond problem).
+
+
+Achieved in Java through interfaces.
+
+
+
+Hybrid Inheritance
+
+A combination of two or more types (e.g., hierarchical + multiple).
+
+
+Not supported directly in Java with classes, but can be simulated using interfaces. 
+
+
+
+13. What is Polymorphism?
+
+Definition: Ability of an object to take many forms. Same method name can behave differently depending on context.
+
+
+Types in Java:
+
+
+Compile-time (Overloading): Same method name, different parameters.
+
+Runtime (Overriding): Subclass provides specific implementation of a method. What is Super Keyword?
+
+ The super keyword is used to refer to the parent class Of a subclass.
+It can be used in two main ways:
+
+To access attributes and methods from the parent class
+
+To call the parent class constructor.
+
+14. What is Inner Class?
+
+Private Inner Class → A nested class declared private, accessible only within its outer class.
+
+
+Static Nested Class → A nested class declared static, which can access only static members of the outer class and doesn’t need an outer class instance.
+
+
+Access Outer Class from Inner Class → A non‑static inner class can directly access all members (including private) of its outer class using OuterClass.this. 
+15. What is Java Interface?
+
+A contract that defines abstract methods and constants, which classes must implement to provide specific behavior.
+
+16. What is Anonymous?
+
+An anonymous class is a class without a name. It is created and used at the same time.
+
+Use anonymous classes when you need to create a short class for one-time use.
+
+17. What is Enum?
+An enum in Java is a special data type that represents a group of constants (unchangeable values).
+It’s used when you have a fixed set of related values, like days of the week, directions.
+
+
+Enum Constructor:
+An enum can also have a constructor just like a class.
+The constructor is called automatically when the constants are created. You cannot call it yourself.
+
+18. Java User Input?
+The Scanner class is used to get user input, and it is found in the java.util package.
+
+
+
+Method
+Description
+
+nextBoolean()
+ Reads a boolean value from the user
+ 
+nextByte()
+ Reads a byte value from the user
+ 
+nextDouble()
+ Reads a double value from the user
+ 
+nextFloat()
+ Reads a float value from the user
+ 
+nextInt()
+ Reads a int value from the user
+ 
+nextLine()
+ Reads a String value from the user
+ 
+nextLong()
+ Reads a long value from the user
+ 
+nextShort()
+ Reads a short value from the user
+ 
+
+19. Java Date and Time?
+Java does not have a built-in Date class, but we can import the java.time package to work with the date and time API.
+Class
+Description
+
+LocalDate
+ Represents a date (year, month, day (yyyy-MM-dd))
+ 
+LocalTime
+ Represents a time (hour, minute, second and nanoseconds (HH-mm-ss-ns))
+ 
+LocalDateTime
+ Represents both a date and a time (yyyy-MM-dd-HH-mm-ss-ns)
+ 
+DateTimeFormatter
+ Formatter for displaying and parsing date-time objects
+ 
+
+JAVA DTASTRUCTUREData structures are ways to store and organize data so you can use it efficiently.
+
+An array is an example of a data structure, which allows multiple elements to be stored in a single variable.
+
+Some of the most common are:
+
+ArrayList
+
+HashSet
+
+HashMap
+
+ArrayList
+
+An ArrayList is a resizable array that can grow as needed.
+
+It is part of the java.util package and implements the List interface. 
+
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create an ArrayList of Strings
+        ArrayList<String> cars = new ArrayList<String>();
+
+        // Add elements
+        cars.add("Volvo");
+        cars.add("BMW");
+        cars.add("Ford");
+        cars.add("Mazda");
+        System.out.println("Initial list: " + cars);
+
+        // Insert element at specific index
+        cars.add(2, "Audi");
+        System.out.println("After inserting Audi at index 2: " + cars);
+
+        // Access elements
+        System.out.println("Element at index 1: " + cars.get(1));
+
+        // Update element
+        cars.set(1, "Mercedes");
+        System.out.println("After updating index 1: " + cars);
+
+        // Remove element by index
+        cars.remove(2);
+        System.out.println("After removing element at index 2: " + cars);
+
+        // Remove element by value
+        cars.remove("Mazda");
+        System.out.println("After removing Mazda: " + cars);
+
+        // Size of ArrayList
+        System.out.println("Size of list: " + cars.size());
+
+        // Iterate using for-each loop
+        System.out.println("Iterating with for-each:");
+        for (String car : cars) {
+            System.out.println(car);
+        }
+
+        // Sort using Collections
+        Collections.sort(cars);
+        System.out.println("Sorted list: " + cars);
+
+        // Reverse order
+        Collections.reverse(cars);
+        System.out.println("Reversed list: " + cars);
+
+        // Shuffle elements
+        Collections.shuffle(cars);
+        System.out.println("Shuffled list: " + cars);
+
+        // Search element (binarySearch requires sorted list)
+        Collections.sort(cars);
+        int index = Collections.binarySearch(cars, "Volvo");
+        System.out.println("Index of Volvo after sorting: " + index);
+
+        // Clear the list
+        cars.clear();
+        System.out.println("After clear: " + cars);
+    }
+}
+-----------------------------------------------------------------Initial list: [Volvo, BMW, Ford, Mazda] 
+After inserting Audi at index 2: [Volvo, BMW, Audi, Ford, Mazda]
+Element at index 1: BMW
+After updating index 1: [Volvo, Mercedes, Audi, Ford, Mazda]
+After removing element at index 2: [Volvo, Mercedes, Ford, Mazda]
+After removing Mazda: [Volvo, Mercedes, Ford]
+Size of list: 3
+Iterating with for-each:
+Volvo
+Mercedes
+Ford
+Sorted list: [Ford, Mercedes, Volvo]
+Reversed list: [Volvo, Mercedes, Ford]
+Shuffled list: [Mercedes, Volvo, Ford]
+Index of Volvo after sorting: 2
+After clear: []
+---------------------------------------------------------------------------------------------------------------------------------
+Java LinkedList// Import LinkedList and Collections classes 
+import java.util.LinkedList;
+import java.util.Collections;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a LinkedList of Strings
+        LinkedList<String> cars = new LinkedList<String>();
+
+        // Add elements
+        cars.add("Volvo");
+        cars.add("BMW");
+        cars.add("Ford");
+        cars.add("Mazda");
+        System.out.println("Initial list: " + cars);
+
+        // Add at specific positions
+        cars.addFirst("Tesla");
+        cars.addLast("Audi");
+        cars.add(2, "Mercedes");
+        System.out.println("After adding Tesla, Audi, Mercedes: " + cars);
+
+        // Access elements
+        System.out.println("First car: " + cars.getFirst());
+        System.out.println("Last car: " + cars.getLast());
+        System.out.println("Car at index 3: " + cars.get(3));
+
+        // Update element
+        cars.set(3, "Jaguar");
+        System.out.println("After updating index 3: " + cars);
+
+        // Remove elements
+        cars.removeFirst();   // removes Tesla
+        cars.removeLast();    // removes Audi
+        cars.remove(2);       // removes element at index 2
+        cars.remove("Mazda"); // removes Mazda
+        System.out.println("After removals: " + cars);
+
+        // Size of LinkedList
+        System.out.println("Size of list: " + cars.size());
+
+        // Iterate using for-each loop
+        System.out.println("Iterating with for-each:");
+        for (String car : cars) {
+            System.out.println(car);
+        }
+
+        // Sort using Collections
+        Collections.sort(cars);
+        System.out.println("Sorted list: " + cars);
+
+        // Reverse order
+        Collections.reverse(cars);
+        System.out.println("Reversed list: " + cars);
+
+        // Shuffle elements
+        Collections.shuffle(cars);
+        System.out.println("Shuffled list: " + cars);
+
+        // Search element (binarySearch requires sorted list)
+        Collections.sort(cars);
+        int index = Collections.binarySearch(cars, "Volvo");
+        System.out.println("Index of Volvo after sorting: " + index);
+
+        // Clear the list
+        cars.clear();
+        System.out.println("After clear: " + cars);
+    }
+}
+-------------------------------------
+Initial list: [Volvo, BMW, Ford, Mazda] 
+After adding Tesla, Audi, Mercedes: [Tesla, Volvo, Mercedes, BMW, Ford, Mazda, Audi]
+First car: Tesla
+Last car: Audi
+Car at index 3: BMW
+After updating index 3: [Tesla, Volvo, Mercedes, Jaguar, Ford, Mazda, Audi]
+After removals: [Volvo, Mercedes, Ford]
+Size of list: 3
+Iterating with for-each:
+Volvo
+Mercedes
+Ford
+Sorted list: [Ford, Mercedes, Volvo]
+Reversed list: [Volvo, Mercedes, Ford]
+Shuffled list: [Mercedes, Volvo, Ford]
+Index of Volvo after sorting: 2
+After clear: []
+----------------------------------------------------------------------------------------------------------------------------
+Java Set
+
+HashSet - fast and unordered
+
+TreeSet - sorted set
+
+LinkedHashSet - ordered by insertion
+
+Java HashSet
+
+A HashSet is a collection of elements where every element is unique.
+
+It is part of the java.util package and implements the Set interface.// Import HashSet and Collections classes 
+
+import java.util.HashSet;
+import java.util.Collections;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a HashSet of Strings
+        HashSet<String> cars = new HashSet<String>();
+
+        // Add elements
+        cars.add("Volvo");
+        cars.add("BMW");
+        cars.add("Ford");
+        cars.add("Mazda");
+        cars.add("BMW"); // duplicate, will be ignored
+        System.out.println("Initial set: " + cars);
+
+        // Check size
+        System.out.println("Size of set: " + cars.size());
+
+        // Check if element exists
+        System.out.println("Contains Ford? " + cars.contains("Ford"));
+        System.out.println("Contains Audi? " + cars.contains("Audi"));
+
+        // Remove element
+        cars.remove("Mazda");
+        System.out.println("After removing Mazda: " + cars);
+
+        // Iterate through HashSet
+        System.out.println("Iterating through set:");
+        for (String car : cars) {
+            System.out.println(car);
+        }
+
+        // Convert to Array for indexed access
+        String[] carArray = cars.toArray(new String[0]);
+        System.out.println("Access via array: " + carArray[0]);
+
+        // Use Collections utilities (need to convert to list first)
+        // Example: sort the elements
+        java.util.ArrayList<String> carList = new java.util.ArrayList<>(cars);
+        Collections.sort(carList);
+        System.out.println("Sorted list from HashSet: " + carList);
+
+        // Clear the set
+        cars.clear();
+        System.out.println("After clear: " + cars);
+    }
+}
+------------------------------------------------------------
+Initial set: [Volvo, BMW, Ford, Mazda] 
+Size of set: 4
+Contains Ford? true
+Contains Audi? false
+After removing Mazda: [Volvo, BMW, Ford]
+Iterating through set:
+Volvo
+BMW
+Ford
+Access via array: Volvo
+Sorted list from HashSet: [BMW, Ford, Volvo]
+After clear: []
+----------------------
+Java TreeSet
+
+A TreeSet is a collection that stores unique elements in sorted order.// Import TreeSet and Collections classes 
+
+import java.util.TreeSet;
+import java.util.Collections;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a TreeSet of Strings
+        TreeSet<String> cars = new TreeSet<String>();
+
+        // Add elements
+        cars.add("Volvo");
+        cars.add("BMW");
+        cars.add("Ford");
+        cars.add("Mazda");
+        cars.add("BMW"); // duplicate, ignored
+        System.out.println("Initial TreeSet (sorted): " + cars);
+
+        // Size of TreeSet
+        System.out.println("Size: " + cars.size());
+
+        // Check if element exists
+        System.out.println("Contains Ford? " + cars.contains("Ford"));
+        System.out.println("Contains Audi? " + cars.contains("Audi"));
+
+        // Access first and last elements
+        System.out.println("First element: " + cars.first());
+        System.out.println("Last element: " + cars.last());
+
+        // Higher, lower, ceiling, floor
+        System.out.println("Higher than Ford: " + cars.higher("Ford"));
+        System.out.println("Lower than Ford: " + cars.lower("Ford"));
+        System.out.println("Ceiling of Fiat: " + cars.ceiling("Fiat"));
+        System.out.println("Floor of Fiat: " + cars.floor("Fiat"));
+
+        // Remove elements
+        cars.remove("Mazda");
+        System.out.println("After removing Mazda: " + cars);
+
+        // Poll first and last (removes them)
+        System.out.println("Poll first: " + cars.pollFirst());
+        System.out.println("Poll last: " + cars.pollLast());
+        System.out.println("After polling: " + cars);
+
+        // Subsets
+        cars.add("Audi");
+        cars.add("Jaguar");
+        cars.add("Tesla");
+        System.out.println("Updated set: " + cars);
+        System.out.println("HeadSet (before Jaguar): " + cars.headSet("Jaguar"));
+        System.out.println("TailSet (from Jaguar): " + cars.tailSet("Jaguar"));
+        System.out.println("SubSet (BMW to Tesla): " + cars.subSet("BMW", "Tesla"));
+
+        // Iterate through TreeSet
+        System.out.println("Iterating:");
+        for (String car : cars) {
+            System.out.println(car);
+        }
+
+        // Clear the set
+        cars.clear();
+        System.out.println("After clear: " + cars);
+    }
+}
+-----------------------------------------------------
+Initial TreeSet (sorted): [BMW, Ford, Mazda, Volvo] 
+Size: 4
+Contains Ford? true
+Contains Audi? false
+First element: BMW
+Last element: Volvo
+Higher than Ford: Mazda
+Lower than Ford: BMW
+Ceiling of Fiat: Mazda
+Floor of Fiat: Ford
+After removing Mazda: [BMW, Ford, Volvo]
+Poll first: BMW
+Poll last: Volvo
+After polling: [Ford]
+Updated set: [Audi, Ford, Jaguar, Tesla]
+HeadSet (before Jaguar): [Audi, Ford]
+TailSet (from Jaguar): [Jaguar, Tesla]
+SubSet (BMW to Tesla): [Ford, Jaguar]
+Iterating:
+Audi
+Ford
+Jaguar
+Tesla
+After clear: []
+
+-----------------------------------------------------------------------------------------------
+Java LinkedHashSet
+
+A LinkedHashSet is a collection that stores unique elements and remembers the order they were added.// Import LinkedHashSet class 
+
+import java.util.LinkedHashSet;
+import java.util.Iterator;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a LinkedHashSet of Strings
+        LinkedHashSet<String> cars = new LinkedHashSet<String>();
+
+        // Add elements
+        cars.add("Volvo");
+        cars.add("BMW");
+        cars.add("Ford");
+        cars.add("Mazda");
+        cars.add("BMW"); // duplicate, ignored
+        System.out.println("Initial LinkedHashSet: " + cars);
+
+        // Size of LinkedHashSet
+        System.out.println("Size: " + cars.size());
+
+        // Check if element exists
+        System.out.println("Contains Ford? " + cars.contains("Ford"));
+        System.out.println("Contains Audi? " + cars.contains("Audi"));
+
+        // Remove element
+        cars.remove("Mazda");
+        System.out.println("After removing Mazda: " + cars);
+
+        // Iterate using for-each loop
+        System.out.println("Iterating with for-each:");
+        for (String car : cars) {
+            System.out.println(car);
+        }
+
+        // Iterate using Iterator
+        System.out.println("Iterating with Iterator:");
+        Iterator<String> it = cars.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+
+        // Convert to Array
+        String[] carArray = cars.toArray(new String[0]);
+        System.out.println("Access via array: " + carArray[0]);
+
+        // isEmpty check
+        System.out.println("Is set empty? " + cars.isEmpty());
+
+        // Add more elements
+        cars.add("Audi");
+        cars.add("Tesla");
+        System.out.println("After adding Audi and Tesla: " + cars);
+
+        // Retain only specific elements
+        LinkedHashSet<String> retainSet = new LinkedHashSet<String>();
+        retainSet.add("BMW");
+        retainSet.add("Tesla");
+        cars.retainAll(retainSet);
+        System.out.println("After retainAll (BMW, Tesla): " + cars);
+
+        // Clear the set
+        cars.clear();
+        System.out.println("After clear: " + cars);
+        System.out.println("Is set empty now? " + cars.isEmpty());
+    }
+}
+-------------------------------------------------
+Initial LinkedHashSet: [Volvo, BMW, Ford, Mazda] 
+Size: 4
+Contains Ford? true
+Contains Audi? false
+After removing Mazda: [Volvo, BMW, Ford]
+Iterating with for-each:
+Volvo
+BMW
+Ford
+Iterating with Iterator:
+Volvo
+BMW
+Ford
+Access via array: Volvo
+Is set empty? false
+After adding Audi and Tesla: [Volvo, BMW, Ford, Audi, Tesla]
+After retainAll (BMW, Tesla): [BMW, Tesla]
+After clear: []
+Is set empty now? true
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+Java Map
+
+The Map interface is a part of the Java Collections Framework and is used to store key-value pairs. Each key must be unique, but values can be duplicated.
+
+A Map is useful when you want to associate a key (like a name or ID) with a value (like an age or description).
+
+Common classes that implement Map:
+
+HashMap - fast and unordered
+
+TreeMap - sorted by key
+
+LinkedHashMap - ordered by insertion
+
+Java HashMap
+
+A HashMap stores items in key/value pairs, where each key maps to a specific value.
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a HashMap with String keys and Integer values
+        HashMap<String, Integer> cars = new HashMap<String, Integer>();
+
+        // Put elements (add key-value pairs)
+        cars.put("Volvo", 100);
+        cars.put("BMW", 200);
+        cars.put("Ford", 300);
+        cars.put("Mazda", 400);
+        cars.put("BMW", 250); // duplicate key, value updated
+        System.out.println("Initial HashMap: " + cars);
+
+        // Size of HashMap
+        System.out.println("Size: " + cars.size());
+
+        // Get value by key
+        System.out.println("Value for key 'Ford': " + cars.get("Ford"));
+
+        // Check if key or value exists
+        System.out.println("Contains key 'Mazda'? " + cars.containsKey("Mazda"));
+        System.out.println("Contains value 400? " + cars.containsValue(400));
+
+        // Remove by key
+        cars.remove("Mazda");
+        System.out.println("After removing Mazda: " + cars);
+
+        // Replace value
+        cars.replace("Volvo", 120);
+        System.out.println("After replacing Volvo value: " + cars);
+
+        // PutIfAbsent (only adds if key not present)
+        cars.putIfAbsent("Tesla", 500);
+        cars.putIfAbsent("BMW", 999); // won't replace existing
+        System.out.println("After putIfAbsent: " + cars);
+
+        // Iterate using for-each loop over entrySet
+        System.out.println("Iterating with entrySet:");
+        for (Map.Entry<String, Integer> entry : cars.entrySet()) {
+            System.out.println(entry.getKey() + " => " + entry.getValue());
+        }
+
+        // Iterate over keys
+        System.out.println("Iterating over keys:");
+        for (String key : cars.keySet()) {
+            System.out.println(key);
+        }
+
+        // Iterate over values
+        System.out.println("Iterating over values:");
+        for (Integer value : cars.values()) {
+            System.out.println(value);
+        }
+
+        // Clone HashMap
+        HashMap<String, Integer> cloned = (HashMap<String, Integer>) cars.clone();
+        System.out.println("Cloned HashMap: " + cloned);
+
+        // isEmpty check
+        System.out.println("Is cars empty? " + cars.isEmpty());
+
+        // Clear HashMap
+        cars.clear();
+        System.out.println("After clear: " + cars);
+        System.out.println("Is cars empty now? " + cars.isEmpty());
+    }
+}
+-----------------------------------------------------
+Initial HashMap: {Volvo=100, BMW=250, Ford=300, Mazda=400}
+Size: 4
+Value for key 'Ford': 300
+Contains key 'Mazda'? true
+Contains value 400? true
+After removing Mazda: {Volvo=100, BMW=250, Ford=300}
+After replacing Volvo value: {Volvo=120, BMW=250, Ford=300}
+After putIfAbsent: {Volvo=120, BMW=250, Ford=300, Tesla=500}
+Iterating with entrySet:
+Volvo => 120
+BMW => 250
+Ford => 300
+Tesla => 500
+Iterating over keys:
+Volvo
+BMW
+Ford
+Tesla
+Iterating over values:
+120
+250
+300
+500
+Cloned HashMap: {Volvo=120, BMW=250, Ford=300, Tesla=500}
+Is cars empty? false
+After clear: {}
+Is cars empty now? true
+-----------------------------------------------------------------------------------------
+Java TreeMap
+
+A TreeMap is a collection that stores key/value pairs in sorted order by key.
+
+// Import TreeMap class
+import java.util.TreeMap;
+import java.util.Map;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a TreeMap with String keys and Integer values
+        TreeMap<String, Integer> cars = new TreeMap<String, Integer>();
+
+        // Put elements (add key-value pairs)
+        cars.put("Volvo", 100);
+        cars.put("BMW", 200);
+        cars.put("Ford", 300);
+        cars.put("Mazda", 400);
+        cars.put("BMW", 250); // duplicate key, value updated
+        System.out.println("Initial TreeMap (sorted by keys): " + cars);
+
+        // Size of TreeMap
+        System.out.println("Size: " + cars.size());
+
+        // Get value by key
+        System.out.println("Value for key 'Ford': " + cars.get("Ford"));
+
+        // Check if key or value exists
+        System.out.println("Contains key 'Mazda'? " + cars.containsKey("Mazda"));
+        System.out.println("Contains value 400? " + cars.containsValue(400));
+
+        // First and last keys
+        System.out.println("First key: " + cars.firstKey());
+        System.out.println("Last key: " + cars.lastKey());
+
+        // Higher, lower, ceiling, floor keys
+        System.out.println("Higher than 'Ford': " + cars.higherKey("Ford"));
+        System.out.println("Lower than 'Ford': " + cars.lowerKey("Ford"));
+        System.out.println("Ceiling of 'Fiat': " + cars.ceilingKey("Fiat"));
+        System.out.println("Floor of 'Fiat': " + cars.floorKey("Fiat"));
+
+        // Remove by key
+        cars.remove("Mazda");
+        System.out.println("After removing Mazda: " + cars);
+
+        // Replace value
+        cars.replace("Volvo", 120);
+        System.out.println("After replacing Volvo value: " + cars);
+
+        // putIfAbsent
+        cars.putIfAbsent("Tesla", 500);
+        cars.putIfAbsent("BMW", 999); // won't replace existing
+        System.out.println("After putIfAbsent: " + cars);
+
+        // Submaps
+        System.out.println("HeadMap (before Ford): " + cars.headMap("Ford"));
+        System.out.println("TailMap (from Ford): " + cars.tailMap("Ford"));
+        System.out.println("SubMap (BMW to Tesla): " + cars.subMap("BMW", "Tesla"));
+
+        // Iterate using entrySet
+        System.out.println("Iterating with entrySet:");
+        for (Map.Entry<String, Integer> entry : cars.entrySet()) {
+            System.out.println(entry.getKey() + " => " + entry.getValue());
+        }
+
+        // Clone TreeMap
+        TreeMap<String, Integer> cloned = (TreeMap<String, Integer>) cars.clone();
+        System.out.println("Cloned TreeMap: " + cloned);
+
+        // isEmpty check
+        System.out.println("Is cars empty? " + cars.isEmpty());
+
+        // Clear TreeMap
+        cars.clear();
+        System.out.println("After clear: " + cars);
+        System.out.println("Is cars empty now? " + cars.isEmpty());
+    }
+}
+-----------------------------------------------------
+Initial TreeMap (sorted by keys): {BMW=250, Ford=300, Mazda=400, Volvo=100}
+Size: 4
+Value for key 'Ford': 300
+Contains key 'Mazda'? true
+Contains value 400? true
+First key: BMW
+Last key: Volvo
+Higher than 'Ford': Mazda
+Lower than 'Ford': BMW
+Ceiling of 'Fiat': Mazda
+Floor of 'Fiat': Ford
+After removing Mazda: {BMW=250, Ford=300, Volvo=100}
+After replacing Volvo value: {BMW=250, Ford=300, Volvo=120}
+After putIfAbsent: {BMW=250, Ford=300, Tesla=500, Volvo=120}
+HeadMap (before Ford): {BMW=250}
+TailMap (from Ford): {Ford=300, Tesla=500, Volvo=120}
+SubMap (BMW to Tesla): {BMW=250, Ford=300}
+Iterating with entrySet:
+BMW => 250
+Ford => 300
+Tesla => 500
+Volvo => 120
+Cloned TreeMap: {BMW=250, Ford=300, Tesla=500, Volvo=120}
+Is cars empty? false
+After clear: {}
+Is cars empty now? true
+---------------------------------------------------------------------------------------------
+Java LinkedHashMap
+
+A LinkedHashMap stores keys and values, and keeps them in the same order you put them in.
+
+
+// Import LinkedHashMap class
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public class Main {
+    public static void main(String[] args) {
+        // Create a LinkedHashMap with String keys and Integer values
+        LinkedHashMap<String, Integer> cars = new LinkedHashMap<String, Integer>();
+
+        // Put elements (add key-value pairs)
+        cars.put("Volvo", 100);
+        cars.put("BMW", 200);
+        cars.put("Ford", 300);
+        cars.put("Mazda", 400);
+        cars.put("BMW", 250); // duplicate key, value updated
+        System.out.println("Initial LinkedHashMap: " + cars);
+
+        // Size of LinkedHashMap
+        System.out.println("Size: " + cars.size());
+
+        // Get value by key
+        System.out.println("Value for key 'Ford': " + cars.get("Ford"));
+
+        // Check if key or value exists
+        System.out.println("Contains key 'Mazda'? " + cars.containsKey("Mazda"));
+        System.out.println("Contains value 400? " + cars.containsValue(400));
+
+        // Remove by key
+        cars.remove("Mazda");
+        System.out.println("After removing Mazda: " + cars);
+
+        // Replace value
+        cars.replace("Volvo", 120);
+        System.out.println("After replacing Volvo value: " + cars);
+
+        // putIfAbsent
+        cars.putIfAbsent("Tesla", 500);
+        cars.putIfAbsent("BMW", 999); // won't replace existing
+        System.out.println("After putIfAbsent: " + cars);
+
+        // Iterate using entrySet
+        System.out.println("Iterating with entrySet:");
+        for (Map.Entry<String, Integer> entry : cars.entrySet()) {
+            System.out.println(entry.getKey() + " => " + entry.getValue());
+        }
+
+        // Iterate over keys
+        System.out.println("Iterating over keys:");
+        for (String key : cars.keySet()) {
+            System.out.println(key);
+        }
+
+        // Iterate over values
+        System.out.println("Iterating over values:");
+        for (Integer value : cars.values()) {
+            System.out.println(value);
+        }
+
+        // Clone LinkedHashMap
+        LinkedHashMap<String, Integer> cloned = (LinkedHashMap<String, Integer>) cars.clone();
+        System.out.println("Cloned LinkedHashMap: " + cloned);
+
+        // isEmpty check
+        System.out.println("Is cars empty? " + cars.isEmpty());
+
+        // Clear LinkedHashMap
+        cars.clear();
+        System.out.println("After clear: " + cars);
+        System.out.println("Is cars empty now? " + cars.isEmpty());
+    }
+}
+-------------------------------
+Initial LinkedHashMap: {Volvo=100, BMW=250, Ford=300, Mazda=400}
+Size: 4
+Value for key 'Ford': 300
+Contains key 'Mazda'? true
+Contains value 400? true
+After removing Mazda: {Volvo=100, BMW=250, Ford=300}
+After replacing Volvo value: {Volvo=120, BMW=250, Ford=300}
+After putIfAbsent: {Volvo=120, BMW=250, Ford=300, Tesla=500}
+Iterating with entrySet:
+Volvo => 120
+BMW => 250
+Ford => 300
+Tesla => 500
+Iterating over keys:
+Volvo
+BMW
+Ford
+Tesla
+Iterating over values:
+120
+250
+300
+500
+Cloned LinkedHashMap: {Volvo=120, BMW=250, Ford=300, Tesla=500}
+Is cars empty? false
+After clear: {}
+Is cars empty now? true
+--------------------------------------------------------------------------------------
+
+
+
+
+​
+
+
+
